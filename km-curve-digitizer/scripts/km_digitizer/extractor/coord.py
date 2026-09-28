@@ -150,17 +150,6 @@ def pixel_to_data(
     return x_data.astype(float), y_data.astype(float)
 
 
-def clean_curve_series(time: np.ndarray, survival: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:
-    """Sort, clip, deduplicate, and enforce non-increasing survival."""
-    _, _, time, survival = clean_curve_points(
-        np.arange(len(time), dtype=float),
-        np.arange(len(time), dtype=float),
-        time,
-        survival,
-    )
-    return time, survival
-
-
 def clean_curve_points(
     x_pixels: np.ndarray,
     y_pixels: np.ndarray,
@@ -271,27 +260,3 @@ def _ensure_curve_origin(
 
     survival[0] = min(1.0, max(survival[0], 0.95))
     return x_pixels, y_pixels, time, survival
-
-
-def recalibrate_axis_bounds_from_curves(
-    axis_bounds: AxisBounds,
-    curve_pixel_sets: list[tuple[np.ndarray, np.ndarray]],
-) -> AxisBounds:
-    """Shift auto-detected left/top bounds to the earliest visible curve start."""
-    if not curve_pixel_sets:
-        return axis_bounds
-
-    min_x = min(int(np.floor(np.min(x_pixels))) for x_pixels, _ in curve_pixel_sets if len(x_pixels))
-    min_y = min(int(np.floor(np.min(y_pixels))) for _, y_pixels in curve_pixel_sets if len(y_pixels))
-
-    left = axis_bounds.left
-    top = axis_bounds.top
-    width = max(1, axis_bounds.width)
-    height = max(1, axis_bounds.height)
-
-    if min_x - axis_bounds.left > max(8, int(width * 0.04)):
-        left = min_x
-    if min_y - axis_bounds.top > max(8, int(height * 0.04)):
-        top = min_y
-
-    return AxisBounds(left=left, right=axis_bounds.right, top=top, bottom=axis_bounds.bottom)

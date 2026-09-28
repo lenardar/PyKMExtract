@@ -72,16 +72,7 @@ Use `scripts/refine_km.py inspect-risk` before editing, and `inspect-risk-cell` 
 
 ## Multiple Studies
 
-For grouped files named like `study01_full.png`, `study01_pfs.png`, and `study01_os.png`, build a manifest with:
-
-```bash
-python3 <skill-dir>/scripts/build_manifest.py \
-  --image-dir images \
-  --literature-md images/literatures.md \
-  --output-json output/manifest.json
-```
-
-For several panels, create one semantic JSON per panel from your own inspection and invoke `extract_km.py` for each manifest entry. Batch orchestration belongs to the calling Codex workflow; this Skill does not call another model or require an API key.
+For several figures or panels, inspect each one, create its semantic JSON, and run the same extraction and review workflow separately. Keep each study's results together in its own output directory. The calling Codex workflow handles repetition; this Skill does not call another model or require an API key.
 
 ## Review Rules
 

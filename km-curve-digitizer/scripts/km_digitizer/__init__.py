@@ -15,7 +15,6 @@ from .contracts import (
     XAxisSpec,
     YAxisSpec,
 )
-from .datasets import build_real_km_manifest, discover_real_km_studies
 from .pipeline import ExtractionPipeline, extract
 from .review import save_overlay
 
@@ -34,8 +33,6 @@ __all__ = [
     "ValidationReport",
     "XAxisSpec",
     "YAxisSpec",
-    "build_real_km_manifest",
-    "discover_real_km_studies",
     "extract",
     "save_overlay",
 ]

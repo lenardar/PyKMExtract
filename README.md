@@ -6,6 +6,22 @@ The skill lets the calling model inspect Kaplan-Meier figures, operate focused e
 
 Before tracing a curve, Codex marks two visible labeled ticks on each axis, checks a third tick when available, and reviews a calibration image. This keeps the printed tick values separate from the point where the axis lines meet, which may not represent zero.
 
+## Axis calibration and correction
+
+Codex first marks the printed tick positions, then checks the generated calibration image against the source. In this Study 01 OS example, orange dots mark the chosen tick values, green squares show independent check ticks, and the blue rectangle marks the plot area. The note below the image reports what the axis-line intersection implies; it is not automatically treated as `(0, 0)`.
+
+<p align="center">
+  <a href="runs/study01/os/axis_review.png"><img src="runs/study01/os/axis_review.png" alt="Study 01 OS axis review with labeled tick marks, check ticks, and plot bounds" width="960"></a>
+</p>
+
+If a tick or plot boundary is misplaced, Codex corrects the marks and reviews the new calibration before accepting the result. For an already edited curve, recalibration preserves its accepted pixel trace rather than replacing it with a fresh automatic extraction. The corrected coordinates are then checked against the source in the overlay and left-to-right scan windows.
+
+<p align="center">
+  <a href="runs/study01/os/overlay.png"><img src="runs/study01/os/overlay.png" alt="Study 01 OS source figure with the digitized step curves overlaid after calibration" width="960"></a>
+</p>
+
+See the [axis calibration workflow](km-curve-digitizer/references/axis-calibration.md) for the marks, checks, and correction commands.
+
 ## Reviewed examples
 
 These ten overlays are the current accepted OS and PFS results for the five bundled development figures. All were recalibrated from Codex-marked labeled ticks and then checked left-to-right against overlapping source-image windows. Earlier point-by-point corrections were retained. The dashed traces are the digitized step curves; each underlying figure and number-at-risk table remains visible for direct visual verification.
@@ -55,8 +71,6 @@ km-curve-digitizer/
     ├── calibrate_axis.py
     ├── recalibrate_result.py
     ├── refine_km.py
-    ├── build_scan_contact.py
-    ├── build_manifest.py
     ├── requirements.txt
     └── km_digitizer/          # internal implementation, not a public package
 ```
