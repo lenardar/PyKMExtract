@@ -1,8 +1,86 @@
 {
   "decision": "accept",
-  "verification": "Full local boards show both colored traces following the source through dense censor marks and the late blue drop, with no switch to the other arm. Risk counts and censor counts match the printed rows.",
-  "review_kind": "base_extraction",
-  "revision": null,
-  "result": "/tmp/base-accept-s05os/result.json",
-  "overlay": "/tmp/base-accept-s05os/overlay.png"
+  "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
+  "review_kind": "edited_candidate",
+  "reviewed_issue_ids": [],
+  "scan_review": "scan_review.json",
+  "revision": {
+    "revision_id": "r0001",
+    "created_at": "2026-09-28T02:11:20.698134+00:00",
+    "observation": "Codex visually marked two labeled ticks per axis and checked an independent third tick against the source image; accepted trace pixels were reprojected to those ticks.",
+    "reason": "Reproject accepted visible pixel trace using model-marked labeled ticks",
+    "actions": [
+      {
+        "type": "set_axis_calibration",
+        "previous_bounds": {
+          "left": 192,
+          "right": 916,
+          "top": 36,
+          "bottom": 398
+        },
+        "previous_anchors": {
+          "x_min_point": {
+            "x": 192,
+            "y": 398
+          },
+          "x_max_point": {
+            "x": 916,
+            "y": 398
+          },
+          "y_min_point": {
+            "x": 192,
+            "y": 398
+          },
+          "y_max_point": {
+            "x": 192,
+            "y": 36
+          }
+        },
+        "new_bounds": {
+          "left": 192,
+          "right": 916,
+          "top": 36,
+          "bottom": 398
+        },
+        "new_anchors": {
+          "x_min_point": {
+            "x": 192,
+            "y": 398
+          },
+          "x_max_point": {
+            "x": 916,
+            "y": 398
+          },
+          "y_min_point": {
+            "x": 192,
+            "y": 398
+          },
+          "y_max_point": {
+            "x": 192,
+            "y": 36
+          }
+        }
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "Chemoradiotherapy alone",
+        "preserved_visible_points": 663,
+        "moved_origin_id": "c1-p0000",
+        "omitted_at_or_before_zero_point_ids": [],
+        "clipped_above_100_percent_point_ids": []
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "Induction chemotherapy with chemoradiotherapy",
+        "preserved_visible_points": 715,
+        "moved_origin_id": "c2-p0000",
+        "omitted_at_or_before_zero_point_ids": [],
+        "clipped_above_100_percent_point_ids": []
+      }
+    ],
+    "status": "accepted",
+    "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged."
+  },
+  "result": "runs/trials/recalibrated/study05-os/accepted/result.json",
+  "overlay": "runs/trials/recalibrated/study05-os/accepted/overlay.png"
 }

@@ -1,1 +1,1 @@
-code,message,curve_id
+issue_id,code,message,curve_id,curve_ids,time_range,pixel_region,requires_visual_review

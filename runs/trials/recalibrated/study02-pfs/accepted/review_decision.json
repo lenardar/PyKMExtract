@@ -1,0 +1,91 @@
+{
+  "decision": "accept",
+  "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
+  "review_kind": "edited_candidate",
+  "reviewed_issue_ids": [],
+  "scan_review": "scan_review.json",
+  "revision": {
+    "revision_id": "r0001",
+    "created_at": "2026-09-28T02:10:23.667923+00:00",
+    "observation": "Codex visually marked two labeled ticks per axis and checked an independent third tick against the source image; accepted trace pixels were reprojected to those ticks.",
+    "reason": "Reproject accepted visible pixel trace using model-marked labeled ticks",
+    "actions": [
+      {
+        "type": "set_axis_calibration",
+        "previous_bounds": {
+          "left": 148,
+          "right": 807,
+          "top": 6,
+          "bottom": 280
+        },
+        "previous_anchors": {
+          "x_min_point": {
+            "x": 148,
+            "y": 280
+          },
+          "x_max_point": {
+            "x": 807,
+            "y": 280
+          },
+          "y_min_point": {
+            "x": 148,
+            "y": 280
+          },
+          "y_max_point": {
+            "x": 148,
+            "y": 6
+          }
+        },
+        "new_bounds": {
+          "left": 148,
+          "right": 807,
+          "top": 6,
+          "bottom": 280
+        },
+        "new_anchors": {
+          "x_min_point": {
+            "x": 162,
+            "y": 280
+          },
+          "x_max_point": {
+            "x": 807,
+            "y": 280
+          },
+          "y_min_point": {
+            "x": 148,
+            "y": 281
+          },
+          "y_max_point": {
+            "x": 148,
+            "y": 7
+          }
+        }
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "Tislelizumab plus chemotherapy",
+        "preserved_visible_points": 610,
+        "moved_origin_id": "c1-p0000",
+        "omitted_at_or_before_zero_point_ids": []
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "Placebo plus chemotherapy",
+        "preserved_visible_points": 629,
+        "moved_origin_id": "c2-p0000",
+        "omitted_at_or_before_zero_point_ids": [
+          "c2-p0001",
+          "c2-p0002",
+          "c2-p0003",
+          "c2-p0004",
+          "c2-p0005",
+          "c2-p0006"
+        ]
+      }
+    ],
+    "status": "accepted",
+    "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged."
+  },
+  "result": "runs/trials/recalibrated/study02-pfs/accepted/result.json",
+  "overlay": "runs/trials/recalibrated/study02-pfs/accepted/overlay.png"
+}

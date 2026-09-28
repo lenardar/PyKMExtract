@@ -1,0 +1,84 @@
+{
+  "decision": "accept",
+  "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
+  "review_kind": "edited_candidate",
+  "reviewed_issue_ids": [],
+  "scan_review": "scan_review.json",
+  "revision": {
+    "revision_id": "r0001",
+    "created_at": "2026-09-28T02:10:24.214985+00:00",
+    "observation": "Codex visually marked two labeled ticks per axis and checked an independent third tick against the source image; accepted trace pixels were reprojected to those ticks.",
+    "reason": "Reproject accepted visible pixel trace using model-marked labeled ticks",
+    "actions": [
+      {
+        "type": "set_axis_calibration",
+        "previous_bounds": {
+          "left": 114,
+          "right": 393,
+          "top": 28,
+          "bottom": 221
+        },
+        "previous_anchors": {
+          "x_min_point": {
+            "x": 114,
+            "y": 221
+          },
+          "x_max_point": {
+            "x": 393,
+            "y": 221
+          },
+          "y_min_point": {
+            "x": 114,
+            "y": 221
+          },
+          "y_max_point": {
+            "x": 114,
+            "y": 28
+          }
+        },
+        "new_bounds": {
+          "left": 114,
+          "right": 393,
+          "top": 28,
+          "bottom": 221
+        },
+        "new_anchors": {
+          "x_min_point": {
+            "x": 115,
+            "y": 221
+          },
+          "x_max_point": {
+            "x": 393,
+            "y": 221
+          },
+          "y_min_point": {
+            "x": 114,
+            "y": 221
+          },
+          "y_max_point": {
+            "x": 114,
+            "y": 28
+          }
+        }
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "Maintenance group",
+        "preserved_visible_points": 251,
+        "moved_origin_id": "c1-p0000",
+        "omitted_at_or_before_zero_point_ids": []
+      },
+      {
+        "type": "recalibrate_curve",
+        "curve": "BSC group",
+        "preserved_visible_points": 269,
+        "moved_origin_id": "c2-p0000",
+        "omitted_at_or_before_zero_point_ids": []
+      }
+    ],
+    "status": "accepted",
+    "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged."
+  },
+  "result": "runs/trials/recalibrated/study03-os/accepted/result.json",
+  "overlay": "runs/trials/recalibrated/study03-os/accepted/overlay.png"
+}

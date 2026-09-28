@@ -1,10 +1,10 @@
-# Review Bundle: curve_edit_r0001
+# Review Bundle: axis_recalibration
 
 ## Summary
 
-- Visual acceptance: `accepted after all ten required local reviews; see review_decision.json`
+- Visual acceptance: `pending model review`
 - Diagnostic checks: `6/8 passed` (navigation only)
-- Diagnostic issues: `10`
+- Diagnostic issues: `9`
 - Image: `study04_os.png`
 - Notes: Focused on panel A (OS) only. Total events and median OS were taken from the OS summary table above the plot. Legend is inside the OS panel; curve-color mapping estimated visually.
 
@@ -33,7 +33,12 @@ Acceptance requires comparing the source-only and overlay panes for every issue 
 - `q007-curve_identity_review`: [curve_identity_review](quality_hotspots/q007-curve_identity_review.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 - `q008-curve_identity_review`: [curve_identity_review](quality_hotspots/q008-curve_identity_review.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 - `q009-curve_identity_review`: [curve_identity_review](quality_hotspots/q009-curve_identity_review.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity
-- `q010-curve_identity_review`: [curve_identity_review](quality_hotspots/q010-curve_identity_review.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 9 consecutive columns; inspect the source crop to confirm that neither trace changes identity
+
+
+
+## Required Left-to-Right Scan
+
+Inspect every overlapping window, source first, then each curve-focused overlay. Complete `scan_review.json`; acceptance is blocked by unreviewed, defective, or ambiguous windows.
 
 
 
@@ -46,8 +51,8 @@ Acceptance requires comparing the source-only and overlay panes for every issue 
 
 ## Curves
 
-- `Nivolumab`: 248 points, tolerance=18
-- `Bevacizumab`: 291 points, tolerance=12
+- `Nivolumab`: 185 points, tolerance=18
+- `Bevacizumab`: 290 points, tolerance=12
 
 ## Validation Issues
 
@@ -60,12 +65,13 @@ Acceptance requires comparing the source-only and overlay panes for every issue 
 - `curve_identity_review`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 - `curve_identity_review`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 - `curve_identity_review`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity
-- `curve_identity_review`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 9 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 
 ## Files
 
 - [digitized_curves.csv](digitized_curves.csv)
 - [validation_issues.csv](validation_issues.csv)
 - [quality_hotspots.json](quality_hotspots.json)
+- [scan_windows.json](scan_windows/scan_windows.json)
+- [scan_review.json](scan_windows/scan_review.json)
 - [risk_table.csv](risk_table.csv)
 - [risk_table.json](risk_table.json)

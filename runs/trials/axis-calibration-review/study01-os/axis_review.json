@@ -1,0 +1,49 @@
+{
+  "x_ticks": [
+    {
+      "value": 0,
+      "x_pixel": 123
+    },
+    {
+      "value": 54,
+      "x_pixel": 801
+    }
+  ],
+  "y_ticks": [
+    {
+      "value": 0,
+      "y_pixel": 272
+    },
+    {
+      "value": 100,
+      "y_pixel": 39
+    }
+  ],
+  "axis_intersection_estimate": {
+    "x_value": -0.07964601769911504,
+    "y_value": -6.437768240343348
+  },
+  "intersection_is_zero": false,
+  "check_tolerance_pixels": 3,
+  "independent_tick_checks": {
+    "x": [
+      {
+        "value": 24.0,
+        "observed_pixel": 424,
+        "expected_pixel": 424,
+        "error_pixels": 0,
+        "agrees_with_calibration": true
+      }
+    ],
+    "y": [
+      {
+        "value": 60.0,
+        "observed_pixel": 132,
+        "expected_pixel": 132,
+        "error_pixels": 0,
+        "agrees_with_calibration": true
+      }
+    ]
+  },
+  "review_note": "Check the marked ticks, labels, plot bounds, and inferred values at the line intersection against the source. The intersection is not assumed to be (0, 0)."
+}

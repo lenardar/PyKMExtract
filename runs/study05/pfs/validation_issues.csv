@@ -1,1 +1,2 @@
-code,message,curve_id
+issue_id,code,message,curve_id,curve_ids,time_range,pixel_region,requires_visual_review
+q001-curve_identity_review,curve_identity_review,curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity,,"[1, 2]","(0.5462068965517242, 2.9131034482758618)","(185, 9, 218, 40)",True

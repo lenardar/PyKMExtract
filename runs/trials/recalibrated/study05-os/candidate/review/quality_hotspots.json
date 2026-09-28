@@ -1,0 +1,62 @@
+[
+  {
+    "issue_id": "q001-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 39 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      2.187845303867403,
+      9.116022099447514
+    ],
+    "pixel_region": [
+      188,
+      17,
+      258,
+      62
+    ],
+    "image": "quality_hotspots/q001-overlap_ambiguity.png"
+  },
+  {
+    "issue_id": "q002-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 20 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      9.662983425414364,
+      13.12707182320442
+    ],
+    "pixel_region": [
+      229,
+      24,
+      280,
+      69
+    ],
+    "image": "quality_hotspots/q002-overlap_ambiguity.png"
+  },
+  {
+    "issue_id": "q003-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 8 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      14.038674033149173,
+      15.314917127071823
+    ],
+    "pixel_region": [
+      253,
+      30,
+      292,
+      74
+    ],
+    "image": "quality_hotspots/q003-curve_identity_review.png"
+  }
+]

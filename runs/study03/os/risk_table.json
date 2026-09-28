@@ -18,9 +18,9 @@
       "raw_text": "52",
       "confidence": "high",
       "pixel_region": [
-        93,
+        94,
         270,
-        135,
+        136,
         281
       ],
       "row_index": 0
@@ -37,7 +37,7 @@
       "pixel_region": [
         149,
         270,
-        191,
+        192,
         281
       ],
       "row_index": 0
@@ -52,7 +52,7 @@
       "raw_text": "28",
       "confidence": "high",
       "pixel_region": [
-        204,
+        205,
         270,
         247,
         281
@@ -69,7 +69,7 @@
       "raw_text": "15",
       "confidence": "high",
       "pixel_region": [
-        260,
+        261,
         270,
         303,
         281
@@ -88,7 +88,7 @@
       "pixel_region": [
         316,
         270,
-        358,
+        359,
         281
       ],
       "row_index": 0
@@ -120,9 +120,9 @@
       "raw_text": "52",
       "confidence": "high",
       "pixel_region": [
-        93,
+        94,
         283,
-        135,
+        136,
         294
       ],
       "row_index": 1
@@ -139,7 +139,7 @@
       "pixel_region": [
         149,
         283,
-        191,
+        192,
         294
       ],
       "row_index": 1
@@ -154,7 +154,7 @@
       "raw_text": "26",
       "confidence": "high",
       "pixel_region": [
-        204,
+        205,
         283,
         247,
         294
@@ -171,7 +171,7 @@
       "raw_text": "12",
       "confidence": "high",
       "pixel_region": [
-        260,
+        261,
         283,
         303,
         294
@@ -190,7 +190,7 @@
       "pixel_region": [
         316,
         283,
-        358,
+        359,
         294
       ],
       "row_index": 1

@@ -1,0 +1,177 @@
+[
+  {
+    "issue_id": "q001-source_gap_review",
+    "code": "source_gap_review",
+    "message": "curve 'Nivolumab' is forward-filled across 10 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
+    "curve_ids": [
+      1
+    ],
+    "time_range": [
+      4.153846153846154,
+      5.105769230769231
+    ],
+    "pixel_region": [
+      113,
+      120,
+      152,
+      171
+    ],
+    "image": "quality_hotspots/q001-source_gap_review.png"
+  },
+  {
+    "issue_id": "q002-source_gap_review",
+    "code": "source_gap_review",
+    "message": "curve 'Nivolumab' is forward-filled across 14 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
+    "curve_ids": [
+      1
+    ],
+    "time_range": [
+      5.884615384615385,
+      7.1826923076923075
+    ],
+    "pixel_region": [
+      133,
+      145,
+      176,
+      206
+    ],
+    "image": "quality_hotspots/q002-source_gap_review.png"
+  },
+  {
+    "issue_id": "q003-source_gap_review",
+    "code": "source_gap_review",
+    "message": "curve 'Bevacizumab' is forward-filled across 19 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
+    "curve_ids": [
+      2
+    ],
+    "time_range": [
+      0.0,
+      1.7307692307692306
+    ],
+    "pixel_region": [
+      65,
+      87,
+      113,
+      135
+    ],
+    "image": "quality_hotspots/q003-source_gap_review.png"
+  },
+  {
+    "issue_id": "q004-source_gap_review",
+    "code": "source_gap_review",
+    "message": "curve 'Bevacizumab' is forward-filled across 10 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
+    "curve_ids": [
+      2
+    ],
+    "time_range": [
+      13.5,
+      14.451923076923077
+    ],
+    "pixel_region": [
+      221,
+      229,
+      260,
+      275
+    ],
+    "image": "quality_hotspots/q004-source_gap_review.png"
+  },
+  {
+    "issue_id": "q005-source_gap_review",
+    "code": "source_gap_review",
+    "message": "curve 'Bevacizumab' is forward-filled across 15 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
+    "curve_ids": [
+      2
+    ],
+    "time_range": [
+      17.221153846153847,
+      18.60576923076923
+    ],
+    "pixel_region": [
+      264,
+      242,
+      308,
+      296
+    ],
+    "image": "quality_hotspots/q005-source_gap_review.png"
+  },
+  {
+    "issue_id": "q006-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      1.4711538461538463,
+      2.5096153846153846
+    ],
+    "pixel_region": [
+      80,
+      89,
+      124,
+      137
+    ],
+    "image": "quality_hotspots/q006-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q007-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      9.605769230769232,
+      10.73076923076923
+    ],
+    "pixel_region": [
+      174,
+      190,
+      219,
+      241
+    ],
+    "image": "quality_hotspots/q007-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q008-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      12.028846153846155,
+      13.067307692307692
+    ],
+    "pixel_region": [
+      202,
+      212,
+      246,
+      259
+    ],
+    "image": "quality_hotspots/q008-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q009-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      15.576923076923075,
+      16.096153846153847
+    ],
+    "pixel_region": [
+      243,
+      234,
+      281,
+      278
+    ],
+    "image": "quality_hotspots/q009-curve_identity_review.png"
+  }
+]

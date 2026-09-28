@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "result_signature": "bc815dd1143378308c8f4b82cfb14dd23891883eb2b3f1a049bad5304d35c379",
+  "direction": "left_to_right",
+  "window_width": 160,
+  "overlap": 48,
+  "curves": [
+    {
+      "id": 1,
+      "name": "Tislelizumab plus chemotherapy"
+    },
+    {
+      "id": 2,
+      "name": "Placebo plus chemotherapy"
+    }
+  ],
+  "windows": [
+    {
+      "window_id": "w001",
+      "time_range": [
+        -1.590698,
+        11.804651
+      ],
+      "pixel_region": [
+        137,
+        0,
+        309,
+        287
+      ],
+      "source_image": "w001_source.png",
+      "all_curves_image": "w001_all_curves.png",
+      "curve_images": {
+        "1": "w001_curve_1.png",
+        "2": "w001_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w002",
+      "time_range": [
+        7.786047,
+        21.181395
+      ],
+      "pixel_region": [
+        249,
+        0,
+        421,
+        287
+      ],
+      "source_image": "w002_source.png",
+      "all_curves_image": "w002_all_curves.png",
+      "curve_images": {
+        "1": "w002_curve_1.png",
+        "2": "w002_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w003",
+      "time_range": [
+        17.162791,
+        30.55814
+      ],
+      "pixel_region": [
+        361,
+        0,
+        533,
+        287
+      ],
+      "source_image": "w003_source.png",
+      "all_curves_image": "w003_all_curves.png",
+      "curve_images": {
+        "1": "w003_curve_1.png",
+        "2": "w003_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w004",
+      "time_range": [
+        26.539535,
+        39.934884
+      ],
+      "pixel_region": [
+        473,
+        0,
+        645,
+        287
+      ],
+      "source_image": "w004_source.png",
+      "all_curves_image": "w004_all_curves.png",
+      "curve_images": {
+        "1": "w004_curve_1.png",
+        "2": "w004_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w005",
+      "time_range": [
+        35.916279,
+        49.311628
+      ],
+      "pixel_region": [
+        585,
+        0,
+        757,
+        287
+      ],
+      "source_image": "w005_source.png",
+      "all_curves_image": "w005_all_curves.png",
+      "curve_images": {
+        "1": "w005_curve_1.png",
+        "2": "w005_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w006",
+      "time_range": [
+        40.604651,
+        54.0
+      ],
+      "pixel_region": [
+        641,
+        0,
+        813,
+        287
+      ],
+      "source_image": "w006_source.png",
+      "all_curves_image": "w006_all_curves.png",
+      "curve_images": {
+        "1": "w006_curve_1.png",
+        "2": "w006_curve_2.png"
+      }
+    }
+  ]
+}

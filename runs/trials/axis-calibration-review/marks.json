@@ -1,0 +1,72 @@
+{
+  "study01/os": {
+    "axis_bounds": {"left": 122, "right": 801, "top": 35, "bottom": 287},
+    "x_ticks": [{"value": 0, "x_pixel": 123}, {"value": 54, "x_pixel": 801}],
+    "x_check_ticks": [{"value": 24, "x_pixel": 424}],
+    "y_ticks": [{"value": 0, "y_pixel": 272}, {"value": 100, "y_pixel": 39}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 132}]
+  },
+  "study01/pfs": {
+    "axis_bounds": {"left": 120, "right": 797, "top": 40, "bottom": 291},
+    "x_ticks": [{"value": 0, "x_pixel": 120}, {"value": 54, "x_pixel": 797}],
+    "x_check_ticks": [{"value": 24, "x_pixel": 421}],
+    "y_ticks": [{"value": 0, "y_pixel": 277}, {"value": 100, "y_pixel": 43}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 137}]
+  },
+  "study02/os": {
+    "axis_bounds": {"left": 143, "right": 807, "top": 5, "bottom": 281},
+    "x_ticks": [{"value": 0, "x_pixel": 162}, {"value": 54, "x_pixel": 807}],
+    "x_check_ticks": [{"value": 27, "x_pixel": 485}],
+    "y_ticks": [{"value": 0, "y_pixel": 281}, {"value": 100, "y_pixel": 6}],
+    "y_check_ticks": [{"value": 50, "y_pixel": 144}]
+  },
+  "study02/pfs": {
+    "axis_bounds": {"left": 148, "right": 807, "top": 6, "bottom": 280},
+    "x_ticks": [{"value": 0, "x_pixel": 162}, {"value": 51, "x_pixel": 807}],
+    "x_check_ticks": [{"value": 24, "x_pixel": 466}],
+    "y_ticks": [{"value": 0, "y_pixel": 281}, {"value": 100, "y_pixel": 7}],
+    "y_check_ticks": [{"value": 50, "y_pixel": 144}]
+  },
+  "study03/os": {
+    "axis_bounds": {"left": 114, "right": 393, "top": 28, "bottom": 221},
+    "x_ticks": [{"value": 0, "x_pixel": 115}, {"value": 60, "x_pixel": 393}],
+    "x_check_ticks": [{"value": 24, "x_pixel": 226}],
+    "y_ticks": [{"value": 0, "y_pixel": 221}, {"value": 100, "y_pixel": 28}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 105}]
+  },
+  "study03/pfs": {
+    "axis_bounds": {"left": 96, "right": 376, "top": 27, "bottom": 220},
+    "x_ticks": [{"value": 0, "x_pixel": 99}, {"value": 60, "x_pixel": 376}],
+    "x_check_ticks": [{"value": 24, "x_pixel": 210}],
+    "y_ticks": [{"value": 0, "y_pixel": 220}, {"value": 100, "y_pixel": 28}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 105}]
+  },
+  "study04/os": {
+    "axis_bounds": {"left": 75, "right": 391, "top": 108, "bottom": 315},
+    "x_ticks": [{"value": 0, "x_pixel": 79}, {"value": 27, "x_pixel": 391}],
+    "x_check_ticks": [{"value": 12, "x_pixel": 218}],
+    "y_ticks": [{"value": 0, "y_pixel": 315}, {"value": 1, "y_pixel": 109}],
+    "y_check_ticks": [{"value": 0.5, "y_pixel": 212}]
+  },
+  "study04/pfs": {
+    "axis_bounds": {"left": 76, "right": 386, "top": 105, "bottom": 314},
+    "x_ticks": [{"value": 0, "x_pixel": 80}, {"value": 27, "x_pixel": 386}],
+    "x_check_ticks": [{"value": 12, "x_pixel": 216}],
+    "y_ticks": [{"value": 0, "y_pixel": 314}, {"value": 1, "y_pixel": 108}],
+    "y_check_ticks": [{"value": 0.5, "y_pixel": 211}]
+  },
+  "study05/os": {
+    "axis_bounds": {"left": 192, "right": 916, "top": 36, "bottom": 398},
+    "x_ticks": [{"value": 0, "x_pixel": 192}, {"value": 132, "x_pixel": 916}],
+    "x_check_ticks": [{"value": 60, "x_pixel": 521}],
+    "y_ticks": [{"value": 0, "y_pixel": 398}, {"value": 100, "y_pixel": 36}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 181}]
+  },
+  "study05/pfs": {
+    "axis_bounds": {"left": 192, "right": 917, "top": 20, "bottom": 384},
+    "x_ticks": [{"value": 0, "x_pixel": 192}, {"value": 132, "x_pixel": 917}],
+    "x_check_ticks": [{"value": 60, "x_pixel": 522}],
+    "y_ticks": [{"value": 0, "y_pixel": 384}, {"value": 100, "y_pixel": 22}],
+    "y_check_ticks": [{"value": 60, "y_pixel": 167}]
+  }
+}

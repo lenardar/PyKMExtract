@@ -14,12 +14,13 @@ Turn one or more Kaplan-Meier figure images into inspectable curve and number-at
    - Use a supplied semantic JSON when available.
    - Otherwise inspect the figure yourself and create JSON matching [references/semantic-schema.md](references/semantic-schema.md).
    - Do not call or configure another vision model. The Codex instance using this Skill is the visual reasoner.
-3. Create a dedicated output directory. Do not overwrite the source image.
-4. Run the deterministic extractor:
+3. Read [references/axis-calibration.md](references/axis-calibration.md). Mark two visible labeled ticks per axis yourself, and use a third visible tick as an independent check when available. Render the axis review image and check the marks against the source before extracting curves. Inspect the inferred value at the axis-line intersection: it may not be zero. Keep plot-search bounds separate from tick positions. Create a dedicated output directory and do not overwrite the source image.
+4. Run the deterministic extractor with the reviewed `--axis-json` produced by `calibrate_axis.py`:
 
    ```bash
    python3 <skill-dir>/scripts/extract_km.py figure.png \
      --semantic-json semantic.json \
+     --axis-json axis-review/axis.json \
      --output-json output/result.json \
      --review-dir output/review
    ```
@@ -30,13 +31,13 @@ Turn one or more Kaplan-Meier figure images into inspectable curve and number-at
 8. Compare the before/after artifacts, then run `refine_km.py verify --scan-review <completed-scan-review.json>` to explicitly accept or reject the candidate. Acceptance is refused while any window, curve, or diagnostic issue remains unreviewed, defective, or ambiguous. If no edit was needed, verify the base extraction with its completed scan review. Rejection restores the parent data while preserving the rejected revision in the audit trail.
    An already accepted result may be accepted again with newer complete, signature-bound scan evidence; this records a `reverified_result` decision without creating a fake edit or changing curve data.
 9. Repeat until no visible defect remains that the available evidence can resolve. Do not stop at recommending that a human perform an edit the skill already exposes.
-10. If the overlay shows incorrect plot bounds, write a reviewed `--axis-json`, rerun, and inspect the new overlay. Use `--axis-export-json` to preserve accepted calibration.
+10. If the overlay reveals incorrect plot bounds or tick placement, correct the marked ticks or bounds and regenerate the axis review. For a base extraction, rerun extraction. For an already accepted result with point edits, use `scripts/recalibrate_result.py` with its reviewed `axis.json` to preserve the accepted visible pixel trace, then scan and verify the new candidate; do not silently replace it with a fresh automatic trace.
 11. Report the accepted output paths, revisions, unresolved ambiguity, and diagnostic findings. The Skill intentionally has no aggregate quality score; visual agreement with the source is the acceptance criterion.
 
 ## Agent Authority
 
 - The calling model chooses what to inspect and whether to add, delete, move, replace, correct, clear, accept, or reject.
-- Geometry detection and diagnostic checks may direct attention but must not autonomously change extracted evidence.
+- Geometry detection and diagnostic checks may direct attention but must not autonomously change extracted evidence. Codex chooses the labeled axis ticks and confirms their rendered positions.
 - Keep edits narrow and evidence-backed. A related cluster may be edited together, but do not bundle unrelated guesses into one revision.
 - Scan coverage is mandatory evidence, not a detector-selected checklist. A clean diagnostic report never permits skipping windows.
 - Do not delegate semantic reading, axis choice, point correction, or acceptance to an internal or external model. Use the deterministic tools directly.

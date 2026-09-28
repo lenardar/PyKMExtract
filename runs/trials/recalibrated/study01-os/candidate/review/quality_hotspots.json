@@ -1,0 +1,142 @@
+[
+  {
+    "issue_id": "q001-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 23 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      0.5575221238938053,
+      2.309734513274336
+    ],
+    "pixel_region": [
+      114,
+      18,
+      168,
+      69
+    ],
+    "image": "quality_hotspots/q001-overlap_ambiguity.png"
+  },
+  {
+    "issue_id": "q002-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      2.7079646017699113,
+      3.185840707964602
+    ],
+    "pixel_region": [
+      141,
+      32,
+      179,
+      81
+    ],
+    "image": "quality_hotspots/q002-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q003-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 22 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      3.504424778761062,
+      5.176991150442478
+    ],
+    "pixel_region": [
+      151,
+      44,
+      204,
+      101
+    ],
+    "image": "quality_hotspots/q003-overlap_ambiguity.png"
+  },
+  {
+    "issue_id": "q004-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      5.575221238938053,
+      6.530973451327434
+    ],
+    "pixel_region": [
+      177,
+      65,
+      221,
+      113
+    ],
+    "image": "quality_hotspots/q004-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q005-curve_identity_review",
+    "code": "curve_identity_review",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 18 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      7.407079646017698,
+      8.761061946902656
+    ],
+    "pixel_region": [
+      200,
+      80,
+      249,
+      132
+    ],
+    "image": "quality_hotspots/q005-curve_identity_review.png"
+  },
+  {
+    "issue_id": "q006-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 20 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      9.31858407079646,
+      10.831858407079645
+    ],
+    "pixel_region": [
+      224,
+      95,
+      275,
+      149
+    ],
+    "image": "quality_hotspots/q006-overlap_ambiguity.png"
+  },
+  {
+    "issue_id": "q007-overlap_ambiguity",
+    "code": "overlap_ambiguity",
+    "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 32 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
+    "curve_ids": [
+      1,
+      2
+    ],
+    "time_range": [
+      10.991150442477876,
+      13.460176991150442
+    ],
+    "pixel_region": [
+      245,
+      110,
+      308,
+      168
+    ],
+    "image": "quality_hotspots/q007-overlap_ambiguity.png"
+  }
+]

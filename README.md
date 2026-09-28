@@ -4,9 +4,11 @@ This repository contains the installable Codex skill in [`km-curve-digitizer/`](
 
 The skill lets the calling model inspect Kaplan-Meier figures, operate focused editing tools, and verify structured curve and number-at-risk outputs. Deterministic code handles measurement and auditable mutations; the model retains review and editing authority. It intentionally does not reconstruct individual patient data or fit survival models.
 
+Before tracing a curve, Codex marks two visible labeled ticks on each axis, checks a third tick when available, and reviews a calibration image. This keeps the printed tick values separate from the point where the axis lines meet, which may not represent zero.
+
 ## Reviewed examples
 
-These ten overlays are the current accepted OS and PFS results for the five bundled development figures. The dashed traces are the digitized step curves; each underlying figure and number-at-risk table remains visible for direct visual verification.
+These ten overlays are the current accepted OS and PFS results for the five bundled development figures. All were recalibrated from Codex-marked labeled ticks and then checked left-to-right against overlapping source-image windows. Earlier point-by-point corrections were retained. The dashed traces are the digitized step curves; each underlying figure and number-at-risk table remains visible for direct visual verification.
 
 | Study | OS | PFS |
 | --- | --- | --- |
@@ -17,6 +19,7 @@ These ten overlays are the current accepted OS and PFS results for the five bund
 | 05 | [![Study 05 OS](docs/assets/examples/study05-os.png)](docs/assets/examples/study05-os.png) | [![Study 05 PFS](docs/assets/examples/study05-pfs.png)](docs/assets/examples/study05-pfs.png) |
 
 The corresponding structured outputs and signature-bound review decisions are indexed in [`runs/summary.json`](runs/summary.json).
+The [full recalibration review](runs/trials/recalibrated/report.md) records how the printed zero ticks differed from the old plot-frame assumptions. Each panel retains its axis marks, visual review, candidate revision, and accepted result.
 
 ## Number-at-risk tables
 
@@ -43,12 +46,16 @@ km-curve-digitizer/
 ├── agents/openai.yaml
 ├── references/
 │   ├── agent-loop.md
+│   ├── axis-calibration.md
 │   ├── correction-schema.md
 │   ├── risk-table.md
 │   └── semantic-schema.md
 └── scripts/
     ├── extract_km.py
+    ├── calibrate_axis.py
+    ├── recalibrate_result.py
     ├── refine_km.py
+    ├── build_scan_contact.py
     ├── build_manifest.py
     ├── requirements.txt
     └── km_digitizer/          # internal implementation, not a public package

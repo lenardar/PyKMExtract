@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "result_signature": "a4e39d2b389731c4b103051e81256ff423a0f0441782b48c6a2c343738bd5dcd",
+  "allowed_statuses": {
+    "window_and_curve": [
+      "clear",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ],
+    "diagnostic_issue": [
+      "false_positive",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ]
+  },
+  "window_reviews": [
+    {
+      "window_id": "w001",
+      "pixel_region": [
+        70,
+        99,
+        242,
+        320
+      ],
+      "time_range": [
+        -0.352941,
+        13.764706
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The steep dark early fall and slower pale comparator fall match the source after the zero-tick shift.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Nivolumab",
+          "status": "clear",
+          "observation": "In w001, the Nivolumab trace was checked against the source-only staircase and neighboring overlap. The steep dark early fall and slower pale comparator fall match the source after the zero-tick shift."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Bevacizumab",
+          "status": "clear",
+          "observation": "In w001, the Bevacizumab trace was checked against the source-only staircase and neighboring overlap. The steep dark early fall and slower pale comparator fall match the source after the zero-tick shift."
+        }
+      ]
+    },
+    {
+      "window_id": "w002",
+      "pixel_region": [
+        182,
+        99,
+        354,
+        320
+      ],
+      "time_range": [
+        9.529412,
+        23.647059
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The dark lower and pale upper staircases agree through the middle plateaus and low tail.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Nivolumab",
+          "status": "clear",
+          "observation": "In w002, the Nivolumab trace was checked against the source-only staircase and neighboring overlap. The dark lower and pale upper staircases agree through the middle plateaus and low tail."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Bevacizumab",
+          "status": "clear",
+          "observation": "In w002, the Bevacizumab trace was checked against the source-only staircase and neighboring overlap. The dark lower and pale upper staircases agree through the middle plateaus and low tail."
+        }
+      ]
+    },
+    {
+      "window_id": "w003",
+      "pixel_region": [
+        220,
+        99,
+        392,
+        320
+      ],
+      "time_range": [
+        12.882353,
+        27.0
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The dark trace stops at its visible endpoint near x=362; the pale curve alone continues to about x=376.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Nivolumab",
+          "status": "clear",
+          "observation": "In w003, the Nivolumab trace was checked against the source-only staircase and neighboring overlap. The dark trace stops at its visible endpoint near x=362; the pale curve alone continues to about x=376."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Bevacizumab",
+          "status": "clear",
+          "observation": "In w003, the Bevacizumab trace was checked against the source-only staircase and neighboring overlap. The dark trace stops at its visible endpoint near x=362; the pale curve alone continues to about x=376."
+        }
+      ]
+    }
+  ],
+  "issue_reviews": [
+    {
+      "issue_id": "q001-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q001-curve_identity_review and overlapping windows w001. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001"
+      ]
+    },
+    {
+      "issue_id": "q002-overlap_ambiguity",
+      "status": "false_positive",
+      "observation": "Checked hotspot q002-overlap_ambiguity and overlapping windows w002, w003. The source-only and focused traces show a close or shared section, but their preceding and following steps preserve both identities.",
+      "window_ids": [
+        "w002",
+        "w003"
+      ]
+    }
+  ]
+}

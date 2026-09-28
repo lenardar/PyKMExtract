@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "result_signature": "795e9de06624c6cf8aafb456f1c1cd37b16c043745a6f5452219c051041e5a11",
+  "allowed_statuses": {
+    "window_and_curve": [
+      "clear",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ],
+    "diagnostic_issue": [
+      "false_positive",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ]
+  },
+  "window_reviews": [
+    {
+      "window_id": "w001",
+      "pixel_region": [
+        116,
+        29,
+        288,
+        293
+      ],
+      "time_range": [
+        -0.079646,
+        12.663717
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. Both colored traces leave 100% together; the early close steps remain separately tracked through 12 months.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w001, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. Both colored traces leave 100% together; the early close steps remain separately tracked through 12 months."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w001, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. Both colored traces leave 100% together; the early close steps remain separately tracked through 12 months."
+        }
+      ]
+    },
+    {
+      "window_id": "w002",
+      "pixel_region": [
+        228,
+        29,
+        400,
+        293
+      ],
+      "time_range": [
+        8.840708,
+        21.584071
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The orange treatment and dark comparator split after the early crossing; both focused traces follow their source ink.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w002, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The orange treatment and dark comparator split after the early crossing; both focused traces follow their source ink."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w002, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The orange treatment and dark comparator split after the early crossing; both focused traces follow their source ink."
+        }
+      ]
+    },
+    {
+      "window_id": "w003",
+      "pixel_region": [
+        340,
+        29,
+        512,
+        293
+      ],
+      "time_range": [
+        17.761062,
+        30.504425
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. Both curves descend through the 18–30 month steps without exchanging identities at the near-touching interval.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w003, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. Both curves descend through the 18–30 month steps without exchanging identities at the near-touching interval."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w003, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. Both curves descend through the 18–30 month steps without exchanging identities at the near-touching interval."
+        }
+      ]
+    },
+    {
+      "window_id": "w004",
+      "pixel_region": [
+        452,
+        29,
+        624,
+        293
+      ],
+      "time_range": [
+        26.681416,
+        39.424779
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The orange upper and dark lower plateaus agree with the source through the 36-month guide.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w004, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The orange upper and dark lower plateaus agree with the source through the 36-month guide."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w004, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The orange upper and dark lower plateaus agree with the source through the 36-month guide."
+        }
+      ]
+    },
+    {
+      "window_id": "w005",
+      "pixel_region": [
+        564,
+        29,
+        736,
+        293
+      ],
+      "time_range": [
+        35.60177,
+        48.345133
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. Dense censor marks do not create spurious drops; each trace follows its own late plateau.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w005, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. Dense censor marks do not create spurious drops; each trace follows its own late plateau."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w005, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. Dense censor marks do not create spurious drops; each trace follows its own late plateau."
+        }
+      ]
+    },
+    {
+      "window_id": "w006",
+      "pixel_region": [
+        635,
+        29,
+        807,
+        293
+      ],
+      "time_range": [
+        41.256637,
+        54.0
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The orange and dark terminal tails stop at their visible source endpoints without a neighboring-curve jump.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w006, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The orange and dark terminal tails stop at their visible source endpoints without a neighboring-curve jump."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w006, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The orange and dark terminal tails stop at their visible source endpoints without a neighboring-curve jump."
+        }
+      ]
+    }
+  ],
+  "issue_reviews": [
+    {
+      "issue_id": "q001-overlap_ambiguity",
+      "status": "false_positive",
+      "observation": "Checked hotspot q001-overlap_ambiguity and overlapping windows w001. The source-only and focused traces show a close or shared section, but their preceding and following steps preserve both identities.",
+      "window_ids": [
+        "w001"
+      ]
+    },
+    {
+      "issue_id": "q002-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q002-curve_identity_review and overlapping windows w001. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001"
+      ]
+    },
+    {
+      "issue_id": "q003-overlap_ambiguity",
+      "status": "false_positive",
+      "observation": "Checked hotspot q003-overlap_ambiguity and overlapping windows w001. The source-only and focused traces show a close or shared section, but their preceding and following steps preserve both identities.",
+      "window_ids": [
+        "w001"
+      ]
+    },
+    {
+      "issue_id": "q004-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q004-curve_identity_review and overlapping windows w001. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001"
+      ]
+    },
+    {
+      "issue_id": "q005-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q005-curve_identity_review and overlapping windows w001, w002. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001",
+        "w002"
+      ]
+    },
+    {
+      "issue_id": "q006-overlap_ambiguity",
+      "status": "false_positive",
+      "observation": "Checked hotspot q006-overlap_ambiguity and overlapping windows w001, w002. The source-only and focused traces show a close or shared section, but their preceding and following steps preserve both identities.",
+      "window_ids": [
+        "w001",
+        "w002"
+      ]
+    },
+    {
+      "issue_id": "q007-overlap_ambiguity",
+      "status": "false_positive",
+      "observation": "Checked hotspot q007-overlap_ambiguity and overlapping windows w001, w002. The source-only and focused traces show a close or shared section, but their preceding and following steps preserve both identities.",
+      "window_ids": [
+        "w001",
+        "w002"
+      ]
+    }
+  ]
+}

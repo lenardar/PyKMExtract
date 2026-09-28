@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "result_signature": "97d79c5cfe00deebb0d08b5bd3244b541e761ceae1d7b0dc5d8f46a19caf0f08",
+  "allowed_statuses": {
+    "window_and_curve": [
+      "clear",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ],
+    "diagnostic_issue": [
+      "false_positive",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ]
+  },
+  "window_reviews": [
+    {
+      "window_id": "w001",
+      "pixel_region": [
+        90,
+        21,
+        262,
+        226
+      ],
+      "time_range": [
+        -0.649819,
+        34.00722
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The earlier point-by-point repair still matches the orange and dark early staircases without diagonal interpolation.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Capecitabine + BSC group",
+          "status": "clear",
+          "observation": "In w001, the Capecitabine + BSC group trace was checked against the source-only staircase and neighboring overlap. The earlier point-by-point repair still matches the orange and dark early staircases without diagonal interpolation."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "BSC group",
+          "status": "clear",
+          "observation": "In w001, the BSC group trace was checked against the source-only staircase and neighboring overlap. The earlier point-by-point repair still matches the orange and dark early staircases without diagonal interpolation."
+        }
+      ]
+    },
+    {
+      "window_id": "w002",
+      "pixel_region": [
+        202,
+        21,
+        374,
+        226
+      ],
+      "time_range": [
+        23.610108,
+        58.267148
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The orange drops around the later time ticks and the dark low plateau follow the source and censor marks.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Capecitabine + BSC group",
+          "status": "clear",
+          "observation": "In w002, the Capecitabine + BSC group trace was checked against the source-only staircase and neighboring overlap. The orange drops around the later time ticks and the dark low plateau follow the source and censor marks."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "BSC group",
+          "status": "clear",
+          "observation": "In w002, the BSC group trace was checked against the source-only staircase and neighboring overlap. The orange drops around the later time ticks and the dark low plateau follow the source and censor marks."
+        }
+      ]
+    },
+    {
+      "window_id": "w003",
+      "pixel_region": [
+        210,
+        21,
+        382,
+        226
+      ],
+      "time_range": [
+        25.34296,
+        60.0
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The final orange and dark plateaus retain their distinct source heights through 60 months.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Capecitabine + BSC group",
+          "status": "clear",
+          "observation": "In w003, the Capecitabine + BSC group trace was checked against the source-only staircase and neighboring overlap. The final orange and dark plateaus retain their distinct source heights through 60 months."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "BSC group",
+          "status": "clear",
+          "observation": "In w003, the BSC group trace was checked against the source-only staircase and neighboring overlap. The final orange and dark plateaus retain their distinct source heights through 60 months."
+        }
+      ]
+    }
+  ],
+  "issue_reviews": []
+}

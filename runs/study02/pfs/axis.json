@@ -7,7 +7,7 @@
   },
   "axis_anchors": {
     "x_min_point": {
-      "x": 148,
+      "x": 162,
       "y": 280
     },
     "x_max_point": {
@@ -16,11 +16,11 @@
     },
     "y_min_point": {
       "x": 148,
-      "y": 280
+      "y": 281
     },
     "y_max_point": {
       "x": 148,
-      "y": 6
+      "y": 7
     }
   }
 }

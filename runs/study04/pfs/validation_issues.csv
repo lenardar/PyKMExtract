@@ -1,1 +1,3 @@
-code,message,curve_id
+issue_id,code,message,curve_id,curve_ids,time_range,pixel_region,requires_visual_review
+q001-curve_identity_review,curve_identity_review,curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 6 consecutive columns; inspect the source crop to confirm that neither trace changes identity,,"[1, 2]","(0.0, 0.44117647058823534)","(70, 93, 95, 124)",True
+q002-overlap_ambiguity,overlap_ambiguity,curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 62 consecutive columns; inspect the source crop to confirm that neither trace changes identity,,"[1, 2]","(19.5, 24.882352941176467)","(291, 285, 372, 321)",True

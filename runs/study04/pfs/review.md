@@ -1,10 +1,10 @@
-# Review Bundle: study04 pfs detailed review
+# Review Bundle: axis_recalibration
 
 ## Summary
 
-- Visual acceptance: `accepted after detailed local model review`; see `review_decision.json`
-- Diagnostic checks: `6/6 passed` (navigation only)
-- Diagnostic issues: `0`
+- Visual acceptance: `pending model review`
+- Diagnostic checks: `6/8 passed` (navigation only)
+- Diagnostic issues: `2`
 - Image: `study04_pfs.png`
 - Notes: Extracted only from panel B (progression-free survival). Curve labels were inferred using the shared legend in panel A and intervention names shown in the panel B summary table. Median PFS table in panel B lists events as 171 for Nivolumab and 146 for Bevacizumab.
 
@@ -20,6 +20,21 @@ Not provided
 
 
 
+## Required Local Reviews
+
+Acceptance requires comparing the source-only and overlay panes for every issue ID below.
+
+- `q001-curve_identity_review`: [curve_identity_review](quality_hotspots/q001-curve_identity_review.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 6 consecutive columns; inspect the source crop to confirm that neither trace changes identity
+- `q002-overlap_ambiguity`: [overlap_ambiguity](quality_hotspots/q002-overlap_ambiguity.png) — curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 62 consecutive columns; inspect the source crop to confirm that neither trace changes identity
+
+
+
+## Required Left-to-Right Scan
+
+Inspect every overlapping window, source first, then each curve-focused overlay. Complete `scan_review.json`; acceptance is blocked by unreviewed, defective, or ambiguous windows.
+
+
+
 
 
 ## Number at Risk
@@ -29,16 +44,20 @@ Not provided
 
 ## Curves
 
-- `Nivolumab`: 307 points, tolerance=32
-- `Bevacizumab`: 299 points, tolerance=24
+- `Nivolumab`: 283 points, tolerance=32
+- `Bevacizumab`: 297 points, tolerance=24
 
 ## Validation Issues
 
-- None
+- `curve_identity_review`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 6 consecutive columns; inspect the source crop to confirm that neither trace changes identity
+- `overlap_ambiguity`: curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 62 consecutive columns; inspect the source crop to confirm that neither trace changes identity
 
 ## Files
 
 - [digitized_curves.csv](digitized_curves.csv)
 - [validation_issues.csv](validation_issues.csv)
+- [quality_hotspots.json](quality_hotspots.json)
+- [scan_windows.json](scan_windows/scan_windows.json)
+- [scan_review.json](scan_windows/scan_review.json)
 - [risk_table.csv](risk_table.csv)
 - [risk_table.json](risk_table.json)

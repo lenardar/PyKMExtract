@@ -1,0 +1,72 @@
+{
+  "study01-os": [
+    "Both colored traces leave 100% together; the early close steps remain separately tracked through 12 months.",
+    "The orange treatment and dark comparator split after the early crossing; both focused traces follow their source ink.",
+    "Both curves descend through the 18–30 month steps without exchanging identities at the near-touching interval.",
+    "The orange upper and dark lower plateaus agree with the source through the 36-month guide.",
+    "Dense censor marks do not create spurious drops; each trace follows its own late plateau.",
+    "The orange and dark terminal tails stop at their visible source endpoints without a neighboring-curve jump."
+  ],
+  "study01-pfs": [
+    "The earlier manually rebuilt 0–4 month staircases stay on the orange and dark source lines through the sharp drop.",
+    "Both traces retain identity where the dark line approaches and crosses the orange line around 10–13 months.",
+    "The 18–30 month upper orange plateau and lower dark steps align with the separate source colors.",
+    "The upper orange censored plateau and lower dark drops through the low tail agree with the source.",
+    "The orange curve continues through late censor marks while the dark curve ends near its last visible low step.",
+    "Only the orange late tail remains visible; the darker curve has no invented extension beyond its endpoint."
+  ],
+  "study02-os": [
+    "The true zero-month tick is inside the frame; the moved origin joins each observed first step without a negative-time segment.",
+    "Blue treatment and beige comparator steps separate after the early overlap and stay on their source-colored ink.",
+    "The middle blue upper and beige lower staircases agree through labels and large censor dots.",
+    "The blue and beige traces preserve their ordered middle-to-late plateaus and visible drops.",
+    "Large censor dots are not mistaken for survival changes on either late plateau.",
+    "Both terminal plateaus follow their own visible source lines and stop at the figure edge."
+  ],
+  "study02-pfs": [
+    "The relocated zero origin and initial blue/beige drops agree with the source after pre-zero detector noise is omitted.",
+    "The rapid beige decline and more gradual blue staircase remain distinct through 8–20 months.",
+    "Blue and beige middle plateaus follow the source despite labels and censor circles.",
+    "The long low beige plateau and higher blue steps align with the visible ink.",
+    "Blue late steps and beige near-floor plateaus retain their separate identities.",
+    "The two terminal tails follow the colored source and do not extend past visible endpoints."
+  ],
+  "study03-os": [
+    "Early orange and dark staircases, including the sharper dark decline, match the source through the dense first half.",
+    "The orange upper and dark lower plateaus and later drops follow the visible source rather than censor ticks.",
+    "Both long terminal plateaus stay at the source heights and end at the plot boundary."
+  ],
+  "study03-pfs": [
+    "The earlier point-by-point repair still matches the orange and dark early staircases without diagonal interpolation.",
+    "The orange drops around the later time ticks and the dark low plateau follow the source and censor marks.",
+    "The final orange and dark plateaus retain their distinct source heights through 60 months."
+  ],
+  "study04-os": [
+    "The dark Nivolumab and pale Bevacizumab early staircases stay distinct through their near-touching drops.",
+    "Both traces follow the source through crossings around 10–18 months; text and censor marks do not redirect them.",
+    "The dark upper tail and pale lower tail remain separate through the late plateaus and visible endpoints."
+  ],
+  "study04-pfs": [
+    "The steep dark early fall and slower pale comparator fall match the source after the zero-tick shift.",
+    "The dark lower and pale upper staircases agree through the middle plateaus and low tail.",
+    "The dark trace stops at its visible endpoint near x=362; the pale curve alone continues to about x=376."
+  ],
+  "study05-os": [
+    "The early cyan and magenta curves separate gradually; censor marks are not treated as drops.",
+    "Both colored staircases continue through the middle decline with the magenta line above cyan.",
+    "The cyan decline and magenta upper plateau remain aligned despite dense censoring.",
+    "Both curves follow their long, shallow plateaus through about 90 months.",
+    "The late magenta drop and later cyan drops occur at the same visible source columns.",
+    "Cyan ends on its lower terminal plateau while magenta remains on the higher plateau.",
+    "The far-right source and focused traces show no invented steps beyond the colored endpoints."
+  ],
+  "study05-pfs": [
+    "The cyan early decline and magenta slower decline match the source; censor marks remain on plateaus.",
+    "Both source-colored middle staircases and their distinct heights remain aligned.",
+    "The cyan middle decline and magenta upper near-plateau follow visible source steps.",
+    "Long mid-to-late plateaus remain horizontal and separated, including dense censor marks.",
+    "The magenta late drop and cyan late drops align with the source at their respective columns.",
+    "Cyan reaches its lower terminal plateau while magenta remains higher.",
+    "Both far-right tails end where the source colors stop, with no extra point from the axis."
+  ]
+}

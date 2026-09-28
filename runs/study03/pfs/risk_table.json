@@ -18,9 +18,9 @@
       "raw_text": "52",
       "confidence": "high",
       "pixel_region": [
-        75,
+        78,
         269,
-        117,
+        120,
         280
       ],
       "row_index": 0
@@ -35,9 +35,9 @@
       "raw_text": "38",
       "confidence": "high",
       "pixel_region": [
-        131,
+        133,
         269,
-        173,
+        175,
         280
       ],
       "row_index": 0
@@ -52,9 +52,9 @@
       "raw_text": "19",
       "confidence": "high",
       "pixel_region": [
-        187,
+        189,
         269,
-        229,
+        231,
         280
       ],
       "row_index": 0
@@ -69,9 +69,9 @@
       "raw_text": "6",
       "confidence": "high",
       "pixel_region": [
-        243,
+        244,
         269,
-        285,
+        286,
         280
       ],
       "row_index": 0
@@ -86,9 +86,9 @@
       "raw_text": "4",
       "confidence": "high",
       "pixel_region": [
-        299,
+        300,
         269,
-        341,
+        342,
         280
       ],
       "row_index": 0
@@ -120,9 +120,9 @@
       "raw_text": "52",
       "confidence": "high",
       "pixel_region": [
-        75,
+        78,
         282,
-        117,
+        120,
         293
       ],
       "row_index": 1
@@ -137,9 +137,9 @@
       "raw_text": "20",
       "confidence": "high",
       "pixel_region": [
-        131,
+        133,
         282,
-        173,
+        175,
         293
       ],
       "row_index": 1
@@ -154,9 +154,9 @@
       "raw_text": "9",
       "confidence": "high",
       "pixel_region": [
-        187,
+        189,
         282,
-        229,
+        231,
         293
       ],
       "row_index": 1
@@ -171,9 +171,9 @@
       "raw_text": "5",
       "confidence": "high",
       "pixel_region": [
-        243,
+        244,
         282,
-        285,
+        286,
         293
       ],
       "row_index": 1
@@ -188,9 +188,9 @@
       "raw_text": "3",
       "confidence": "high",
       "pixel_region": [
-        299,
+        300,
         282,
-        341,
+        342,
         293
       ],
       "row_index": 1

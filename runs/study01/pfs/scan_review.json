@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "result_signature": "946a798a1fa6b3a81455d929fe7f5367fc656df15a3953864857e46fa0d3c18e",
+  "allowed_statuses": {
+    "window_and_curve": [
+      "clear",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ],
+    "diagnostic_issue": [
+      "false_positive",
+      "confirmed_defect",
+      "resolved",
+      "ambiguous"
+    ]
+  },
+  "window_reviews": [
+    {
+      "window_id": "w001",
+      "pixel_region": [
+        114,
+        34,
+        286,
+        297
+      ],
+      "time_range": [
+        0.0,
+        12.762186
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The earlier manually rebuilt 0–4 month staircases stay on the orange and dark source lines through the sharp drop.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w001, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The earlier manually rebuilt 0–4 month staircases stay on the orange and dark source lines through the sharp drop."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w001, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The earlier manually rebuilt 0–4 month staircases stay on the orange and dark source lines through the sharp drop."
+        }
+      ]
+    },
+    {
+      "window_id": "w002",
+      "pixel_region": [
+        226,
+        34,
+        398,
+        297
+      ],
+      "time_range": [
+        8.93353,
+        21.695716
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. Both traces retain identity where the dark line approaches and crosses the orange line around 10–13 months.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w002, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. Both traces retain identity where the dark line approaches and crosses the orange line around 10–13 months."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w002, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. Both traces retain identity where the dark line approaches and crosses the orange line around 10–13 months."
+        }
+      ]
+    },
+    {
+      "window_id": "w003",
+      "pixel_region": [
+        338,
+        34,
+        510,
+        297
+      ],
+      "time_range": [
+        17.867061,
+        30.629247
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The 18–30 month upper orange plateau and lower dark steps align with the separate source colors.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w003, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The 18–30 month upper orange plateau and lower dark steps align with the separate source colors."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w003, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The 18–30 month upper orange plateau and lower dark steps align with the separate source colors."
+        }
+      ]
+    },
+    {
+      "window_id": "w004",
+      "pixel_region": [
+        450,
+        34,
+        622,
+        297
+      ],
+      "time_range": [
+        26.800591,
+        39.562777
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The upper orange censored plateau and lower dark drops through the low tail agree with the source.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w004, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The upper orange censored plateau and lower dark drops through the low tail agree with the source."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w004, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The upper orange censored plateau and lower dark drops through the low tail agree with the source."
+        }
+      ]
+    },
+    {
+      "window_id": "w005",
+      "pixel_region": [
+        562,
+        34,
+        734,
+        297
+      ],
+      "time_range": [
+        35.734121,
+        48.496307
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. The orange curve continues through late censor marks while the dark curve ends near its last visible low step.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w005, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. The orange curve continues through late censor marks while the dark curve ends near its last visible low step."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w005, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. The orange curve continues through late censor marks while the dark curve ends near its last visible low step."
+        }
+      ]
+    },
+    {
+      "window_id": "w006",
+      "pixel_region": [
+        631,
+        34,
+        803,
+        297
+      ],
+      "time_range": [
+        41.237814,
+        54.0
+      ],
+      "status": "clear",
+      "observation": "Viewed source-only, combined and both focused overlays. Only the orange late tail remains visible; the darker curve has no invented extension beyond its endpoint.",
+      "curve_reviews": [
+        {
+          "curve_id": 1,
+          "curve_name": "Tislelizumab",
+          "status": "clear",
+          "observation": "In w006, the Tislelizumab trace was checked against the source-only staircase and neighboring overlap. Only the orange late tail remains visible; the darker curve has no invented extension beyond its endpoint."
+        },
+        {
+          "curve_id": 2,
+          "curve_name": "Sorafenib",
+          "status": "clear",
+          "observation": "In w006, the Sorafenib trace was checked against the source-only staircase and neighboring overlap. Only the orange late tail remains visible; the darker curve has no invented extension beyond its endpoint."
+        }
+      ]
+    }
+  ],
+  "issue_reviews": [
+    {
+      "issue_id": "q002-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q002-curve_identity_review and overlapping windows w001, w002. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001",
+        "w002"
+      ]
+    },
+    {
+      "issue_id": "q003-curve_identity_review",
+      "status": "false_positive",
+      "observation": "Checked hotspot q003-curve_identity_review and overlapping windows w001, w002. The source-only and two focused traces retain their own colored steps through this near-contact; no identity switch is visible.",
+      "window_ids": [
+        "w001",
+        "w002"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "result_signature": "795e9de06624c6cf8aafb456f1c1cd37b16c043745a6f5452219c051041e5a11",
+  "direction": "left_to_right",
+  "window_width": 160,
+  "overlap": 48,
+  "curves": [
+    {
+      "id": 1,
+      "name": "Tislelizumab"
+    },
+    {
+      "id": 2,
+      "name": "Sorafenib"
+    }
+  ],
+  "windows": [
+    {
+      "window_id": "w001",
+      "time_range": [
+        -0.079646,
+        12.663717
+      ],
+      "pixel_region": [
+        116,
+        29,
+        288,
+        293
+      ],
+      "source_image": "w001_source.png",
+      "all_curves_image": "w001_all_curves.png",
+      "curve_images": {
+        "1": "w001_curve_1.png",
+        "2": "w001_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w002",
+      "time_range": [
+        8.840708,
+        21.584071
+      ],
+      "pixel_region": [
+        228,
+        29,
+        400,
+        293
+      ],
+      "source_image": "w002_source.png",
+      "all_curves_image": "w002_all_curves.png",
+      "curve_images": {
+        "1": "w002_curve_1.png",
+        "2": "w002_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w003",
+      "time_range": [
+        17.761062,
+        30.504425
+      ],
+      "pixel_region": [
+        340,
+        29,
+        512,
+        293
+      ],
+      "source_image": "w003_source.png",
+      "all_curves_image": "w003_all_curves.png",
+      "curve_images": {
+        "1": "w003_curve_1.png",
+        "2": "w003_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w004",
+      "time_range": [
+        26.681416,
+        39.424779
+      ],
+      "pixel_region": [
+        452,
+        29,
+        624,
+        293
+      ],
+      "source_image": "w004_source.png",
+      "all_curves_image": "w004_all_curves.png",
+      "curve_images": {
+        "1": "w004_curve_1.png",
+        "2": "w004_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w005",
+      "time_range": [
+        35.60177,
+        48.345133
+      ],
+      "pixel_region": [
+        564,
+        29,
+        736,
+        293
+      ],
+      "source_image": "w005_source.png",
+      "all_curves_image": "w005_all_curves.png",
+      "curve_images": {
+        "1": "w005_curve_1.png",
+        "2": "w005_curve_2.png"
+      }
+    },
+    {
+      "window_id": "w006",
+      "time_range": [
+        41.256637,
+        54.0
+      ],
+      "pixel_region": [
+        635,
+        29,
+        807,
+        293
+      ],
+      "source_image": "w006_source.png",
+      "all_curves_image": "w006_all_curves.png",
+      "curve_images": {
+        "1": "w006_curve_1.png",
+        "2": "w006_curve_2.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+cell_id,curve_id,curve_name,time_index,time,n_risk,confidence,pixel_left,pixel_top,pixel_right,pixel_bottom
+risk-c1-t000,1,Capecitabine + BSC group,0,0.0,52,high,78,269,120,280
+risk-c1-t001,1,Capecitabine + BSC group,1,12.0,38,high,133,269,175,280
+risk-c1-t002,1,Capecitabine + BSC group,2,24.0,19,high,189,269,231,280
+risk-c1-t003,1,Capecitabine + BSC group,3,36.0,6,high,244,269,286,280
+risk-c1-t004,1,Capecitabine + BSC group,4,48.0,4,high,300,269,342,280
+risk-c1-t005,1,Capecitabine + BSC group,5,60.0,1,high,355,269,397,280
+risk-c2-t000,2,BSC group,0,0.0,52,high,78,282,120,293
+risk-c2-t001,2,BSC group,1,12.0,20,high,133,282,175,293
+risk-c2-t002,2,BSC group,2,24.0,9,high,189,282,231,293
+risk-c2-t003,2,BSC group,3,36.0,5,high,244,282,286,293
+risk-c2-t004,2,BSC group,4,48.0,3,high,300,282,342,293
+risk-c2-t005,2,BSC group,5,60.0,0,high,355,282,397,293

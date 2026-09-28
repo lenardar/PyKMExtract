@@ -66,7 +66,7 @@ Requirements:
 - Preserve the value as printed or observed, even when a row is unexpectedly non-monotonic. Validation will flag the sequence for visual review instead of silently changing it.
 - Confidence values are `high`, `medium`, or `low`.
 
-An axis override file may contain:
+The preferred axis override is generated from Codex-marked visible ticks; see [axis-calibration.md](axis-calibration.md). The low-level override file may contain:
 
 ```json
 {
@@ -81,3 +81,4 @@ An axis override file may contain:
 ```
 
 Bounds use source-image pixel coordinates. Anchors are optional; when absent they are derived from the rectangular bounds.
+Those corner-derived anchors assume the axis endpoints represent the semantic minimum and maximum. Do not rely on them when visible tick positions differ from the frame edges or the axis-line intersection does not carry the assumed value.
