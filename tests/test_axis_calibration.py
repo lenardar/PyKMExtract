@@ -22,11 +22,12 @@ class AxisCalibrationTests(unittest.TestCase):
     def test_recalibration_preserves_accepted_point_edits_and_changes_signature(self):
         root = Path(__file__).resolve().parents[1]
         accepted = ExtractionResult.model_validate_json(
-            (root / "runs/trials/full-review/study01-pfs/recheck/accepted/result.json").read_text(encoding="utf-8")
+            (root / "runs/study01/pfs/result.json").read_text(encoding="utf-8")
         )
         axis = json.loads(
-            (root / "runs/trials/axis-calibration-review/study01-pfs/axis.json").read_text(encoding="utf-8")
+            (root / "runs/study01/pfs/axis.json").read_text(encoding="utf-8")
         )
+        axis["axis_anchors"]["y_min_point"]["y"] += 1
         reprojected = recalibrate_result(
             accepted,
             AxisBounds.model_validate(axis["axis_bounds"]),
@@ -45,18 +46,36 @@ class AxisCalibrationTests(unittest.TestCase):
             np.testing.assert_allclose(new_display_y[1:], old_display_y[1:])
             self.assertEqual(new.time[0], 0)
             self.assertEqual(new.survival[0], 1)
-        self.assertEqual(accepted.axis_anchors.y_min_point.y, 291)
+        self.assertEqual(accepted.axis_anchors.y_min_point.y, 277)
 
     def test_recalibration_moves_origin_and_omits_pre_zero_detector_points(self):
         root = Path(__file__).resolve().parents[1]
         accepted = ExtractionResult.model_validate_json(
-            (root / "runs/trials/full-review/study02-pfs/accepted/result.json").read_text(encoding="utf-8")
+            (root / "runs/study02/pfs/result.json").read_text(encoding="utf-8")
         )
         axis = json.loads(
-            (root / "runs/trials/axis-calibration-review/study02-pfs/axis.json").read_text(encoding="utf-8")
+            (root / "runs/study02/pfs/axis.json").read_text(encoding="utf-8")
         )
+        # Recreate an older frame-based calibration with six detector pixels
+        # before the printed zero tick, without retaining a separate trial tree.
+        parent = accepted.model_copy(deep=True)
+        parent.axis_anchors.x_min_point.x = 148
+        for curve in parent.curves:
+            curve.x_pixels[0] = 148.0
+            if curve.id == 2:
+                curve.x_pixels[1:1] = [float(x) for x in range(156, 162)]
+                curve.y_pixels[1:1] = [7.0] * 6
+                curve.point_ids[1:1] = [f"synthetic-prezero-{x}" for x in range(156, 162)]
+            time, survival = pixel_to_data(
+                np.asarray(curve.x_pixels), np.asarray(curve.y_pixels),
+                parent.axis_bounds, parent.semantic.x_axis, parent.semantic.y_axis,
+                axis_anchors=parent.axis_anchors,
+            )
+            curve.time = time.tolist()
+            curve.survival = survival.tolist()
+            curve.point_count = len(curve.time)
         reprojected = recalibrate_result(
-            accepted,
+            parent,
             AxisBounds.model_validate(axis["axis_bounds"]),
             AxisAnchors.model_validate(axis["axis_anchors"]),
             observation="Printed zero-month tick aligns with x=162",
@@ -66,13 +85,13 @@ class AxisCalibrationTests(unittest.TestCase):
         self.assertTrue(all(x > 162 for curve in reprojected.curves for x in curve.x_pixels[1:]))
         actions = reprojected.revisions[-1].actions
         self.assertEqual(len(actions[2]["omitted_at_or_before_zero_point_ids"]), 6)
-        self.assertEqual(accepted.curves[1].x_pixels[0], 148)
+        self.assertEqual(parent.curves[1].x_pixels[0], 148)
 
     def test_real_pfs_zero_gridline_is_above_axis_line(self):
         root = Path(__file__).resolve().parents[1]
         image_path = root / "images" / "study01_pfs.png"
         accepted = json.loads(
-            (root / "runs" / "trials" / "full-review" / "study01-pfs" / "recheck" / "accepted" / "result.json").read_text(encoding="utf-8")
+            (root / "runs/study01/pfs/result.json").read_text(encoding="utf-8")
         )
         marks = {
             "axis_bounds": accepted["axis_bounds"],

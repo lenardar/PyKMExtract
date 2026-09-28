@@ -1,1032 +1,126 @@
 {
-  "workflow": "Codex visual operator + deterministic KM inspection/editing tools",
   "panels_total": 10,
   "panels_accepted": 10,
-  "panels_pending_scan_review": 0,
-  "notes": [
-    "All ten panels were recalibrated from Codex-marked labeled ticks with independent check ticks, then inspected source-first through overlapping windows and accepted with exact-result scan signatures.",
-    "Accepted visible pixel steps and previous model-authored point repairs were preserved; old pre-zero detector points and synthetic origins were handled in auditable recalibration revisions.",
-    "All number-at-risk values were compared with the source and retained; cell localization was recomputed under the new x-axis calibration."
-  ],
   "panels": [
     {
       "study": "study01",
       "endpoint": "os",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 122,
-        "right": 801,
-        "top": 35,
-        "bottom": 287
-      },
-      "curve_tolerances": {
-        "Tislelizumab": 32,
-        "Sorafenib": 52
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 23 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            0.5575221238938053,
-            2.309734513274336
-          ],
-          "pixel_region": [
-            120,
-            24,
-            162,
-            63
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q002-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            2.7079646017699113,
-            3.185840707964602
-          ],
-          "pixel_region": [
-            147,
-            38,
-            173,
-            75
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q003-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 22 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            3.504424778761062,
-            5.176991150442478
-          ],
-          "pixel_region": [
-            157,
-            50,
-            198,
-            95
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q004-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            5.575221238938053,
-            6.530973451327434
-          ],
-          "pixel_region": [
-            183,
-            71,
-            215,
-            107
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q005-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 18 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            7.407079646017698,
-            8.761061946902656
-          ],
-          "pixel_region": [
-            206,
-            86,
-            243,
-            126
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q006-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 20 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            9.31858407079646,
-            10.831858407079645
-          ],
-          "pixel_region": [
-            230,
-            101,
-            269,
-            143
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q007-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 32 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            10.991150442477876,
-            13.460176991150442
-          ],
-          "pixel_region": [
-            251,
-            116,
-            302,
-            162
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study01-os/accepted/overlay.png",
+      "result": "runs/study01/os/result.json",
+      "overlay": "runs/study01/os/overlay.png",
       "curves_csv": "runs/study01/os/digitized_curves.csv",
       "risk_table_csv": "runs/study01/os/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study01-os/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study01-os/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study01-os/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 123,
-          "y": 287
-        },
-        "x_max_point": {
-          "x": 801,
-          "y": 287
-        },
-        "y_min_point": {
-          "x": 122,
-          "y": 272
-        },
-        "y_max_point": {
-          "x": 122,
-          "y": 39
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study01-os/axis_review.png"
+      "axis_marks": "runs/study01/os/axis_marks.json",
+      "axis_review": "runs/study01/os/axis_review.png",
+      "scan_review": "runs/study01/os/scan_review.json",
+      "review_decision": "runs/study01/os/review_decision.json"
     },
     {
       "study": "study01",
       "endpoint": "pfs",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 120,
-        "right": 797,
-        "top": 40,
-        "bottom": 291
-      },
-      "curve_tolerances": {
-        "Tislelizumab": 40,
-        "Sorafenib": 64
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-coverage",
-          "code": "coverage",
-          "message": "curve 'Sorafenib' covers too little of the x-axis",
-          "curve_id": 2,
-          "curve_ids": [],
-          "time_range": null,
-          "pixel_region": null,
-          "requires_visual_review": false
-        },
-        {
-          "issue_id": "q002-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 16 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            10.5288035450517,
-            11.725258493353028
-          ],
-          "pixel_region": [
-            242,
-            214,
-            277,
-            246
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q003-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab' and 'Sorafenib' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            11.964549483013295,
-            12.921713441654358
-          ],
-          "pixel_region": [
-            260,
-            218,
-            292,
-            252
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 3,
-      "overlay": "runs/trials/recalibrated/study01-pfs/accepted/overlay.png",
+      "result": "runs/study01/pfs/result.json",
+      "overlay": "runs/study01/pfs/overlay.png",
       "curves_csv": "runs/study01/pfs/digitized_curves.csv",
       "risk_table_csv": "runs/study01/pfs/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study01-pfs/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study01-pfs/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study01-pfs/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 120,
-          "y": 291
-        },
-        "x_max_point": {
-          "x": 797,
-          "y": 291
-        },
-        "y_min_point": {
-          "x": 120,
-          "y": 277
-        },
-        "y_max_point": {
-          "x": 120,
-          "y": 43
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study01-pfs/axis_review.png"
+      "axis_marks": "runs/study01/pfs/axis_marks.json",
+      "axis_review": "runs/study01/pfs/axis_review.png",
+      "scan_review": "runs/study01/pfs/scan_review.json",
+      "review_decision": "runs/study01/pfs/review_decision.json"
     },
     {
       "study": "study02",
       "endpoint": "os",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 143,
-        "right": 807,
-        "top": 5,
-        "bottom": 281
-      },
-      "curve_tolerances": {
-        "Tislelizumab plus chemotherapy": 12,
-        "Placebo plus chemotherapy": 8
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab plus chemotherapy' and 'Placebo plus chemotherapy' are within 4 pixels for 8 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            0.41860465116279066,
-            1.0046511627906978
-          ],
-          "pixel_region": [
-            157,
-            0,
-            184,
-            23
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q002-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Tislelizumab plus chemotherapy' and 'Placebo plus chemotherapy' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            4.102325581395349,
-            5.1069767441860465
-          ],
-          "pixel_region": [
-            201,
-            0,
-            233,
-            34
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q003-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Tislelizumab plus chemotherapy' and 'Placebo plus chemotherapy' are within 4 pixels for 25 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            8.790697674418606,
-            10.8
-          ],
-          "pixel_region": [
-            257,
-            10,
-            301,
-            43
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study02-os/accepted/overlay.png",
+      "result": "runs/study02/os/result.json",
+      "overlay": "runs/study02/os/overlay.png",
       "curves_csv": "runs/study02/os/digitized_curves.csv",
       "risk_table_csv": "runs/study02/os/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study02-os/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study02-os/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study02-os/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 162,
-          "y": 281
-        },
-        "x_max_point": {
-          "x": 807,
-          "y": 281
-        },
-        "y_min_point": {
-          "x": 143,
-          "y": 281
-        },
-        "y_max_point": {
-          "x": 143,
-          "y": 6
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study02-os/axis_review.png"
+      "axis_marks": "runs/study02/os/axis_marks.json",
+      "axis_review": "runs/study02/os/axis_review.png",
+      "scan_review": "runs/study02/os/scan_review.json",
+      "review_decision": "runs/study02/os/review_decision.json"
     },
     {
       "study": "study02",
       "endpoint": "pfs",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 148,
-        "right": 807,
-        "top": 6,
-        "bottom": 280
-      },
-      "curve_tolerances": {
-        "Tislelizumab plus chemotherapy": 8,
-        "Placebo plus chemotherapy": 8
-      },
-      "validation_issues": [],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study02-pfs/accepted/overlay.png",
+      "result": "runs/study02/pfs/result.json",
+      "overlay": "runs/study02/pfs/overlay.png",
       "curves_csv": "runs/study02/pfs/digitized_curves.csv",
       "risk_table_csv": "runs/study02/pfs/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study02-pfs/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study02-pfs/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study02-pfs/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 162,
-          "y": 280
-        },
-        "x_max_point": {
-          "x": 807,
-          "y": 280
-        },
-        "y_min_point": {
-          "x": 148,
-          "y": 281
-        },
-        "y_max_point": {
-          "x": 148,
-          "y": 7
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study02-pfs/axis_review.png"
+      "axis_marks": "runs/study02/pfs/axis_marks.json",
+      "axis_review": "runs/study02/pfs/axis_review.png",
+      "scan_review": "runs/study02/pfs/scan_review.json",
+      "review_decision": "runs/study02/pfs/review_decision.json"
     },
     {
       "study": "study03",
       "endpoint": "os",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 114,
-        "right": 393,
-        "top": 28,
-        "bottom": 221
-      },
-      "curve_tolerances": {
-        "Maintenance group": 24,
-        "BSC group": 52
-      },
-      "validation_issues": [],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study03-os/accepted/overlay.png",
+      "result": "runs/study03/os/result.json",
+      "overlay": "runs/study03/os/overlay.png",
       "curves_csv": "runs/study03/os/digitized_curves.csv",
       "risk_table_csv": "runs/study03/os/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study03-os/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study03-os/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study03-os/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 115,
-          "y": 221
-        },
-        "x_max_point": {
-          "x": 393,
-          "y": 221
-        },
-        "y_min_point": {
-          "x": 114,
-          "y": 221
-        },
-        "y_max_point": {
-          "x": 114,
-          "y": 28
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study03-os/axis_review.png"
+      "axis_marks": "runs/study03/os/axis_marks.json",
+      "axis_review": "runs/study03/os/axis_review.png",
+      "scan_review": "runs/study03/os/scan_review.json",
+      "review_decision": "runs/study03/os/review_decision.json"
     },
     {
       "study": "study03",
       "endpoint": "pfs",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 96,
-        "right": 376,
-        "top": 27,
-        "bottom": 220
-      },
-      "curve_tolerances": {
-        "Capecitabine + BSC group": 18,
-        "BSC group": 64
-      },
-      "validation_issues": [],
-      "revision_count": 3,
-      "overlay": "runs/trials/recalibrated/study03-pfs/accepted/overlay.png",
+      "result": "runs/study03/pfs/result.json",
+      "overlay": "runs/study03/pfs/overlay.png",
       "curves_csv": "runs/study03/pfs/digitized_curves.csv",
       "risk_table_csv": "runs/study03/pfs/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study03-pfs/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study03-pfs/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study03-pfs/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 99,
-          "y": 220
-        },
-        "x_max_point": {
-          "x": 376,
-          "y": 220
-        },
-        "y_min_point": {
-          "x": 96,
-          "y": 220
-        },
-        "y_max_point": {
-          "x": 96,
-          "y": 28
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study03-pfs/axis_review.png"
+      "axis_marks": "runs/study03/pfs/axis_marks.json",
+      "axis_review": "runs/study03/pfs/axis_review.png",
+      "scan_review": "runs/study03/pfs/scan_review.json",
+      "review_decision": "runs/study03/pfs/review_decision.json"
     },
     {
       "study": "study04",
       "endpoint": "os",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 75,
-        "right": 391,
-        "top": 108,
-        "bottom": 315
-      },
-      "curve_tolerances": {
-        "Nivolumab": 18,
-        "Bevacizumab": 12
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-source_gap_review",
-          "code": "source_gap_review",
-          "message": "curve 'Nivolumab' is forward-filled across 10 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
-          "curve_id": 1,
-          "curve_ids": [
-            1
-          ],
-          "time_range": [
-            4.153846153846154,
-            5.105769230769231
-          ],
-          "pixel_region": [
-            119,
-            126,
-            146,
-            165
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q002-source_gap_review",
-          "code": "source_gap_review",
-          "message": "curve 'Nivolumab' is forward-filled across 14 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
-          "curve_id": 1,
-          "curve_ids": [
-            1
-          ],
-          "time_range": [
-            5.884615384615385,
-            7.1826923076923075
-          ],
-          "pixel_region": [
-            139,
-            151,
-            170,
-            200
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q003-source_gap_review",
-          "code": "source_gap_review",
-          "message": "curve 'Bevacizumab' is forward-filled across 19 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
-          "curve_id": 2,
-          "curve_ids": [
-            2
-          ],
-          "time_range": [
-            0.0,
-            1.7307692307692306
-          ],
-          "pixel_region": [
-            71,
-            93,
-            107,
-            129
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q004-source_gap_review",
-          "code": "source_gap_review",
-          "message": "curve 'Bevacizumab' is forward-filled across 10 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
-          "curve_id": 2,
-          "curve_ids": [
-            2
-          ],
-          "time_range": [
-            13.5,
-            14.451923076923077
-          ],
-          "pixel_region": [
-            227,
-            235,
-            254,
-            269
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q005-source_gap_review",
-          "code": "source_gap_review",
-          "message": "curve 'Bevacizumab' is forward-filled across 15 columns without matching source-color pixels; inspect the source crop for a missed drop or trace switch",
-          "curve_id": 2,
-          "curve_ids": [
-            2
-          ],
-          "time_range": [
-            17.221153846153847,
-            18.60576923076923
-          ],
-          "pixel_region": [
-            270,
-            248,
-            302,
-            290
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q006-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            1.4711538461538463,
-            2.5096153846153846
-          ],
-          "pixel_region": [
-            86,
-            95,
-            118,
-            131
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q007-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            9.605769230769232,
-            10.73076923076923
-          ],
-          "pixel_region": [
-            180,
-            196,
-            213,
-            235
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q008-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 13 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            12.028846153846155,
-            13.067307692307692
-          ],
-          "pixel_region": [
-            208,
-            218,
-            240,
-            253
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q009-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 7 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            15.576923076923075,
-            16.096153846153847
-          ],
-          "pixel_region": [
-            249,
-            240,
-            275,
-            272
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 3,
-      "overlay": "runs/trials/recalibrated/study04-os/accepted/overlay.png",
+      "result": "runs/study04/os/result.json",
+      "overlay": "runs/study04/os/overlay.png",
       "curves_csv": "runs/study04/os/digitized_curves.csv",
       "risk_table_csv": "runs/study04/os/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study04-os/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study04-os/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study04-os/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 79,
-          "y": 315
-        },
-        "x_max_point": {
-          "x": 391,
-          "y": 315
-        },
-        "y_min_point": {
-          "x": 75,
-          "y": 315
-        },
-        "y_max_point": {
-          "x": 75,
-          "y": 109
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study04-os/axis_review.png"
+      "axis_marks": "runs/study04/os/axis_marks.json",
+      "axis_review": "runs/study04/os/axis_review.png",
+      "scan_review": "runs/study04/os/scan_review.json",
+      "review_decision": "runs/study04/os/review_decision.json"
     },
     {
       "study": "study04",
       "endpoint": "pfs",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 76,
-        "right": 386,
-        "top": 105,
-        "bottom": 314
-      },
-      "curve_tolerances": {
-        "Nivolumab": 32,
-        "Bevacizumab": 24
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 6 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            0.0,
-            0.44117647058823534
-          ],
-          "pixel_region": [
-            70,
-            93,
-            95,
-            124
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q002-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Nivolumab' and 'Bevacizumab' are within 4 pixels for 62 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            19.5,
-            24.882352941176467
-          ],
-          "pixel_region": [
-            291,
-            285,
-            372,
-            321
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 2,
-      "overlay": "runs/trials/recalibrated/study04-pfs/accepted/overlay.png",
+      "result": "runs/study04/pfs/result.json",
+      "overlay": "runs/study04/pfs/overlay.png",
       "curves_csv": "runs/study04/pfs/digitized_curves.csv",
       "risk_table_csv": "runs/study04/pfs/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study04-pfs/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study04-pfs/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study04-pfs/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 80,
-          "y": 314
-        },
-        "x_max_point": {
-          "x": 386,
-          "y": 314
-        },
-        "y_min_point": {
-          "x": 76,
-          "y": 314
-        },
-        "y_max_point": {
-          "x": 76,
-          "y": 108
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study04-pfs/axis_review.png"
+      "axis_marks": "runs/study04/pfs/axis_marks.json",
+      "axis_review": "runs/study04/pfs/axis_review.png",
+      "scan_review": "runs/study04/pfs/scan_review.json",
+      "review_decision": "runs/study04/pfs/review_decision.json"
     },
     {
       "study": "study05",
       "endpoint": "os",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 192,
-        "right": 916,
-        "top": 36,
-        "bottom": 398
-      },
-      "curve_tolerances": {
-        "Chemoradiotherapy alone": 40,
-        "Induction chemotherapy with chemoradiotherapy": 40
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 39 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            2.187845303867403,
-            9.116022099447514
-          ],
-          "pixel_region": [
-            194,
-            23,
-            252,
-            56
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q002-overlap_ambiguity",
-          "code": "overlap_ambiguity",
-          "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 20 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            9.662983425414364,
-            13.12707182320442
-          ],
-          "pixel_region": [
-            235,
-            30,
-            274,
-            63
-          ],
-          "requires_visual_review": true
-        },
-        {
-          "issue_id": "q003-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 8 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            14.038674033149173,
-            15.314917127071823
-          ],
-          "pixel_region": [
-            259,
-            36,
-            286,
-            68
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study05-os/accepted/overlay.png",
+      "result": "runs/study05/os/result.json",
+      "overlay": "runs/study05/os/overlay.png",
       "curves_csv": "runs/study05/os/digitized_curves.csv",
       "risk_table_csv": "runs/study05/os/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study05-os/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study05-os/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study05-os/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 192,
-          "y": 398
-        },
-        "x_max_point": {
-          "x": 916,
-          "y": 398
-        },
-        "y_min_point": {
-          "x": 192,
-          "y": 398
-        },
-        "y_max_point": {
-          "x": 192,
-          "y": 36
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study05-os/axis_review.png"
+      "axis_marks": "runs/study05/os/axis_marks.json",
+      "axis_review": "runs/study05/os/axis_review.png",
+      "scan_review": "runs/study05/os/scan_review.json",
+      "review_decision": "runs/study05/os/review_decision.json"
     },
     {
       "study": "study05",
       "endpoint": "pfs",
-      "status": "accepted_after_marked_tick_and_window_review",
-      "review_kind": "axis_recalibrated_candidate",
-      "verification": "Codex reviewed every source-first overlapping window, each focused curve, all visual hotspots, and the number-at-risk board after marked-tick recalibration; preserved source-backed steps agree and risk counts remain unchanged.",
-      "axis_bounds": {
-        "left": 192,
-        "right": 917,
-        "top": 20,
-        "bottom": 384
-      },
-      "curve_tolerances": {
-        "Chemoradiotherapy alone": 40,
-        "Induction chemotherapy with chemoradiotherapy": 40
-      },
-      "validation_issues": [
-        {
-          "issue_id": "q001-curve_identity_review",
-          "code": "curve_identity_review",
-          "message": "curves 'Chemoradiotherapy alone' and 'Induction chemotherapy with chemoradiotherapy' are within 4 pixels for 14 consecutive columns; inspect the source crop to confirm that neither trace changes identity",
-          "curve_id": null,
-          "curve_ids": [
-            1,
-            2
-          ],
-          "time_range": [
-            0.5462068965517242,
-            2.9131034482758618
-          ],
-          "pixel_region": [
-            185,
-            9,
-            218,
-            40
-          ],
-          "requires_visual_review": true
-        }
-      ],
-      "revision_count": 1,
-      "overlay": "runs/trials/recalibrated/study05-pfs/accepted/overlay.png",
+      "result": "runs/study05/pfs/result.json",
+      "overlay": "runs/study05/pfs/overlay.png",
       "curves_csv": "runs/study05/pfs/digitized_curves.csv",
       "risk_table_csv": "runs/study05/pfs/risk_table.csv",
-      "review_decision": "runs/trials/recalibrated/study05-pfs/accepted/review_decision.json",
-      "result": "runs/trials/recalibrated/study05-pfs/accepted/result.json",
-      "scan_review": "runs/trials/recalibrated/study05-pfs/accepted/scan_review.json",
-      "axis_anchors": {
-        "x_min_point": {
-          "x": 192,
-          "y": 384
-        },
-        "x_max_point": {
-          "x": 917,
-          "y": 384
-        },
-        "y_min_point": {
-          "x": 192,
-          "y": 384
-        },
-        "y_max_point": {
-          "x": 192,
-          "y": 22
-        }
-      },
-      "axis_review": "runs/trials/axis-calibration-review/study05-pfs/axis_review.png"
+      "axis_marks": "runs/study05/pfs/axis_marks.json",
+      "axis_review": "runs/study05/pfs/axis_review.png",
+      "scan_review": "runs/study05/pfs/scan_review.json",
+      "review_decision": "runs/study05/pfs/review_decision.json"
     }
   ]
 }

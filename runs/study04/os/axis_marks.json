@@ -1,0 +1,40 @@
+{
+  "axis_bounds": {
+    "left": 75,
+    "right": 391,
+    "top": 108,
+    "bottom": 315
+  },
+  "x_ticks": [
+    {
+      "value": 0,
+      "x_pixel": 79
+    },
+    {
+      "value": 27,
+      "x_pixel": 391
+    }
+  ],
+  "x_check_ticks": [
+    {
+      "value": 12,
+      "x_pixel": 218
+    }
+  ],
+  "y_ticks": [
+    {
+      "value": 0,
+      "y_pixel": 315
+    },
+    {
+      "value": 1,
+      "y_pixel": 109
+    }
+  ],
+  "y_check_ticks": [
+    {
+      "value": 0.5,
+      "y_pixel": 212
+    }
+  ]
+}

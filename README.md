@@ -19,7 +19,7 @@ These ten overlays are the current accepted OS and PFS results for the five bund
 | 05 | [![Study 05 OS](docs/assets/examples/study05-os.png)](docs/assets/examples/study05-os.png) | [![Study 05 PFS](docs/assets/examples/study05-pfs.png)](docs/assets/examples/study05-pfs.png) |
 
 The corresponding structured outputs and signature-bound review decisions are indexed in [`runs/summary.json`](runs/summary.json).
-The [full recalibration review](runs/trials/recalibrated/report.md) records how the printed zero ticks differed from the old plot-frame assumptions. Each panel retains its axis marks, visual review, candidate revision, and accepted result.
+Each panel's current data and evidence live together under `runs/studyXX/os/` or `runs/studyXX/pfs/`: `result.json`, exports, overlay, axis marks, and review decision. [`runs/summary.json`](runs/summary.json) is only a short index, not another copy of the results.
 
 ## Number-at-risk tables
 
@@ -61,7 +61,7 @@ km-curve-digitizer/
     └── km_digitizer/          # internal implementation, not a public package
 ```
 
-The repository-level `tests/`, `images/`, and `runs/` directories are development fixtures and historical review outputs. They are not required when installing the skill folder. The installed skill can extract both curve coordinates and long-format number-at-risk tables, with auditable edits for either output. Codex supplies semantic JSON from its own image inspection; the skill does not call an external model.
+The repository-level `tests/`, `images/`, and `runs/` directories are development fixtures and reviewed example outputs. They are not required when installing the skill folder. The installed skill can extract both curve coordinates and long-format number-at-risk tables, with auditable edits for either output. Codex supplies semantic JSON from its own image inspection; the skill does not call an external model.
 
 ## Development checks
 
